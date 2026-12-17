@@ -1,0 +1,14 @@
+INVITACIÓN DIGITAL — EMMA SOPHIA, 2 AÑITOS
+Fecha: 28 diciembre 2026, 2:30 p. m.
+
+Pantallas completas (sin scroll largo): portada, fecha, ubicación, contador, WhatsApp y cierre.
+Desliza hacia arriba o abajo, o usa las flechas para pasar página. El tractor aparece al cambiar de página.
+Los animales originales del PDF se distribuyen de forma diferente en cada pantalla.
+
+Música Rhenné.mp3: se inicia al tocar Abrir invitación, según los permisos del navegador.
+Ubicación: https://maps.app.goo.gl/WB3DqvFbjbk6Qb6x9
+WhatsApp: 469 603 2470
+
+PARA SUBIR A GITHUB PAGES:
+Sube index.html, style.css, script.js y la carpeta assets completa en la raíz del repositorio.
+No cambies nombres de archivos ni su estructura. Publica desde main / (root).
